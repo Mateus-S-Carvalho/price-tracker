@@ -1,0 +1,2 @@
+# only needed for make_preview.py
+pymupdf>=1.24
